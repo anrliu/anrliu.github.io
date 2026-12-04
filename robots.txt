@@ -1,0 +1,7 @@
+---
+layout: null
+sitemap: false
+---
+# This site is shared by link only and is not meant to appear in search engines.
+User-agent: *
+Disallow: /

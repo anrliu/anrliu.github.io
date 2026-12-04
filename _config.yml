@@ -231,6 +231,11 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
+  # site is link-only: keep every page out of sitemap.xml (2026-12-03)
+  - scope:
+      path: ""
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
@@ -263,7 +268,7 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: paper
       author_profile: true
       share: false
       comments: true
@@ -301,12 +306,7 @@ timezone: Etc/UTC # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 # Plugins
 plugins:
-  - jekyll-feed
-  - jekyll-gist
-  - jekyll-paginate
-  - jekyll-sitemap
   - jekyll-redirect-from
-  - jemoji
 
 # Mimic GitHub Pages with --safe
 whitelist:
