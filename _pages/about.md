@@ -8,7 +8,7 @@ redirect_from:
 ---
 {% assign jmp = site.publications | where: "category", "jmp" | first %}
 <section class="hero">
-  <div class="hero-photo"><img src="/images/anran-liu.jpg" alt="Portrait of Anran Liu" width="210" height="262"></div>
+  <div class="hero-photo"><img src="/images/headshot.jpg" alt="Portrait of Anran Liu" width="200" height="200"></div>
   <div>
     <h1>Anran Liu<span class="zh" lang="zh">刘安然</span></h1>
     <p class="role">PhD Candidate in Economics, University of California, Davis</p>
